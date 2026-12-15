@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f2f5fb; color: #243047; }
+header { background: #254b8f; color: white; text-align: center; padding: 25px 15px; }
+header h1 { margin: 0 0 8px; }
+header p { margin: 0; }
+main { width: min(1000px, 92%); margin: 25px auto; }
+.panel { background: white; padding: 22px; margin-bottom: 22px; border-radius: 10px; box-shadow: 0 3px 14px #00000012; }
+h2 { margin-top: 0; color: #254b8f; }
+label { display: block; margin: 12px 0 6px; font-weight: bold; }
+input, select { width: 100%; padding: 11px; border: 1px solid #cbd3e1; border-radius: 6px; font-size: 15px; }
+button { margin-top: 17px; padding: 11px 18px; background: #254b8f; color: white; border: 0; border-radius: 6px; cursor: pointer; }
+button:hover { background: #17376d; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 650px; }
+th, td { padding: 11px; border-bottom: 1px solid #e1e6ef; text-align: left; }
+th { background: #eaf0fb; }
+.edit, .delete { display: inline-block; margin: 2px; padding: 6px 9px; border-radius: 4px; color: white; text-decoration: none; }
+.edit { background: #21865a; } .delete { background: #c33c46; }
+.message { padding: 12px; background: #e1f5e9; color: #17633a; border-radius: 6px; }
+footer { text-align: center; color: #65718a; padding: 18px; }
